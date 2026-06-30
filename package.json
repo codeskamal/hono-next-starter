@@ -1,0 +1,18 @@
+{
+  "name": "hono-next-starter",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "db:generate": "pnpm --filter @hono-next/db db:generate",
+    "db:migrate": "pnpm --filter @hono-next/db db:migrate"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.62.0",
+    "@typescript-eslint/parser": "^8.62.0",
+    "eslint": "^9.39.4",
+    "turbo": "^2.10.0"
+  },
+  "packageManager": "pnpm@11.0.0"
+}

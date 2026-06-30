@@ -1,0 +1,22 @@
+{
+  "name": "@hono-next/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsx build src/index.ts --out-dir dist"
+  },
+  "dependencies": {
+    "@hono-next/db": "workspace:*",
+    "@hono-next/rbac": "workspace:*",
+    "@hono/node-server": "^2.0.6",
+    "@hono/zod-validator": "^0.2.2",
+    "dotenv": "^17.4.2",
+    "hono": "^4.4.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.0"
+  }
+}
